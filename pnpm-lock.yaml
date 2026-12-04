@@ -175,8 +175,8 @@ importers:
         specifier: 16.2.0
         version: 16.2.0(postcss@8.5.33)
       postcss-loader:
-        specifier: 8.2.1
-        version: 8.2.1(@typescript/typescript6@6.0.2)(postcss@8.5.33)(webpack@5.95.0(@swc/core@1.15.0)(esbuild@0.27.2))
+        specifier: 8.2.2
+        version: 8.2.2(@typescript/typescript6@6.0.2)(postcss@8.5.33)(webpack@5.95.0(@swc/core@1.15.0)(esbuild@0.27.2))
       prettier:
         specifier: 3.10.1
         version: 3.10.1
@@ -5794,8 +5794,8 @@ packages:
       ts-node:
         optional: true
 
-  postcss-loader@8.2.1:
-    resolution: {integrity: sha512-k98jtRzthjj3f76MYTs9JTpRqV1RaaMhEU0Lpw9OTmQZQdppg4B30VZ74BojuBHt3F4KyubHJoXCMUeM8Bqeow==}
+  postcss-loader@8.2.2:
+    resolution: {integrity: sha512-NMFUxyFeNHdQSnK0wewFwnkYwsjmohSZzGUBTjcxPMJzOOf7BVANeU8rljwkfjuWhZVRSGgCaXwV6YSkfETeyg==}
     engines: {node: '>= 18.12.0'}
     peerDependencies:
       '@rspack/core': 0.x || ^1.0.0 || ^2.0.0-0
@@ -13313,7 +13313,7 @@ snapshots:
     optionalDependencies:
       postcss: 8.5.33
 
-  postcss-loader@8.2.1(@typescript/typescript6@6.0.2)(postcss@8.5.33)(webpack@5.95.0(@swc/core@1.15.0)(esbuild@0.27.2)):
+  postcss-loader@8.2.2(@typescript/typescript6@6.0.2)(postcss@8.5.33)(webpack@5.95.0(@swc/core@1.15.0)(esbuild@0.27.2)):
     dependencies:
       cosmiconfig: 9.0.0(@typescript/typescript6@6.0.2)
       jiti: 2.5.1
